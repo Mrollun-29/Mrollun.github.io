@@ -9,6 +9,8 @@
   --color-verdegris: rgb(137, 168, 148);
   --color-grad2: rgb(181, 255, 225);
 
+  --color-titulos: var(--color-principal);
+
 
   /*RGB pero ahora con transparencia*/
   --color-blancotransparente: rgba(255,255,255, 0.15);
@@ -27,19 +29,21 @@
 
 }
 
-@media (prefers-color-scheme: dark) {
 
-    :root {
+:root[data-theme="dark"] {
 
-        --color-fondo: oklch(18% 0.03 250);
-        --color-fondo2: oklch(23% 0.04 250);
+    --color-fondo: oklch(18% 0.03 250);
 
-        --color-textos: oklch(95% 0.02 90);
+    --color-fondo2: oklch(23% 0.04 250);
 
-        --color-blanco: oklch(100% 0 0);
+    --color-textos: oklch(95% 0.02 90);
 
-        --sombra: 0 8px 25px rgb(0 0 0 / 40%);
-    }
+    --color-titulos: oklch(85% 0.08 180);
+
+    --sombra: 0 8px 25px rgb(0 0 0 / 40%);
+
+
+
 
 }
 
@@ -478,15 +482,43 @@ footer {
 }
 
 
+/*Para los links en el texto*/
+
+.enlace:link {
+
+    color: var(--color-secundario);
+
+    font-weight: 600;
+}
+
+.enlace:visited {
+
+    color: #8789C0;
+}
+
+.enlace:hover {
+
+    color: var(--color-grad2);
+
+    text-decoration: underline;
+
+}
 
 
 
+/* links en el menú*/
 
+.navbar a:visited {
 
+    color: var(--color-grad2);
 
+}
 
+.navbar a:hover {
 
+    color: var(--color-secundario);
 
+}
 
 
 @media (max-width: 450px) {
