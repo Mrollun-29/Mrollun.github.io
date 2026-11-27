@@ -28,3 +28,4 @@ boton.addEventListener("click", function () {
     aplicarTema(actual === "dark" ? "light" : "dark");
 
 });
+
