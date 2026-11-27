@@ -674,3 +674,7 @@ footer {
     
 }
 
+/* padding quitar pa entrantes*/
+#entrantes {
+    padding-top: 0;
+}
