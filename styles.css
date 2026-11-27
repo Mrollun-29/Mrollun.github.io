@@ -68,14 +68,14 @@ box-sizing: border-box;
 body {
     min-height: 100vh; 
     font-family: "Montserrat", sans-serif;
-}
-
-
-body {
     background-color: var(--color-fondo);
     color: var(--color-textos);
+    padding-top: var(--alto-cabecera);
+    padding-bottom: var(--alto-pie);
 
 }
+
+
 
 
 .seccion {
@@ -465,6 +465,11 @@ footer {
 
 
 @media (max-width: 700px) {
+    :root {
+
+        --alto-cabecera: 150px;
+
+    }
 
     .cabecera {
 
@@ -565,6 +570,13 @@ footer {
 
 
 @media (max-width: 450px) {
+
+    :root {
+         
+        --alto-cabecera: 260px; 
+        
+    }
+
 
     .navbar {
         flex-direction: column;
