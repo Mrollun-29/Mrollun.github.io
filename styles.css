@@ -16,6 +16,8 @@
   --color-blancotransparente: rgba(255,255,255, 0.15);
   --color-negrotransparente: rgba(0,0,0,0.15);
 
+  --color-borde: rgba(0, 0, 0, 0.1);
+
     /*Colores con OKLCH*/
   --color-fondo: oklch(98% 0.01 90);
   --color-fondo2: oklch(94% 0.02 90);
@@ -44,6 +46,8 @@
     --color-titulos: oklch(85% 0.08 180);
 
     --sombra: 0 8px 25px rgb(0 0 0 / 40%);
+
+    --color-borde: rgba(255, 255, 255, 0.15);
 
 
 
@@ -484,7 +488,7 @@ footer {
 @media (max-width: 700px) {
     :root {
 
-        --alto-cabecera: 150px;
+        --alto-cabecera: 190px;
 
     }
 
@@ -504,8 +508,9 @@ footer {
 
     .navbar {
 
-        gap: 15px;
-        flex-wrap: wrap;
+        gap: 8px;
+        flex-direction: column;
+        padding: 10px 15px;
         justify-content: center;
     }
 
@@ -563,7 +568,7 @@ footer {
 
 .enlace:hover {
 
-    color: var(--color-grad2);
+    color: var(--color-titulos);
 
     text-decoration: underline;
 
@@ -590,15 +595,18 @@ footer {
 
     :root {
          
-        --alto-cabecera: 260px; 
+        --alto-cabecera: 200px; 
         
     }
 
 
     .navbar {
-        flex-direction: column;
+        flex-direction: row;
+
+        flex-wrap: wrap;
+        justify-content: center;
         align-items: center;
-        gap: 10px;
+        gap: 8px 15px;
     }
 
     .hero h1 {

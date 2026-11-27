@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario Restaurante Mala Brasa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=dark_mode,emergency_heat,light_mode,location_on,mail,phone,restaurant" />
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecera">
+
+        <div class="logo">
+
+            <span> MALA BRASA </span>
+
+            <span class="material-symbols-outlined" id="icono">emergency_heat</span>
+        
+        </div>
+
+        <nav class="navbar">
+
+            <a href="index.html">Inicio</a>
+
+            <a href="carta.html">Carta</a>
+
+            <a href="horario.html">Horario</a>
+
+            <a href="reservas.html">Reservas</a>
+
+            <a href="ofertas.html">Ofertas</a>
+
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+
+        <button type="button" class="botonTema" id="botonTema">
+
+            <span class="material-symbols-outlined" id="iconoTema">dark_mode</span>
+        
+        </button>
+    </header>
+
+    <section class="seccion horario-seccion" id="horario">
+
+        <h2>Nuestro horario</h2>
+
+        <p class="parrafo">
+            Abrimos todos los días menos el domingo. Los viernes y sábados la cocina se alarga una hora más para que nadie se quede sin su brasa.
+        </p>
+
+        <div class="tabla-horario">
+
+            <table class="horario">
+
+                <thead>
+
+                    <tr>
+
+
+                        <th>Día</th>
+
+                        <th>Horario</th>
+
+                    </tr>
+
+                </thead>
+                <tbody>
+
+                    <tr><td>Lunes</td><td>12:00 - 22:00</td></tr>
+
+                    <tr><td>Martes</td><td>12:00 - 22:00</td></tr>
+
+                    <tr><td>Miércoles</td><td>12:00 - 22:00</td></tr>
+
+
+                    <tr><td>Jueves</td><td>12:00 - 22:00</td></tr>
+
+
+                    <tr><td>Viernes</td><td>12:00 - 23:00</td></tr>
+
+                    <tr><td>Sábado</td><td>13:00 - 23:00</td></tr>
+
+                    <tr><td>Domingo</td><td class="cerrado">Cerrado</td></tr>
+
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <footer>
+        
+        <p>2026 Mala Brasa - Restaurante a la brasa - Manuel Roldán Luna</p>
+    </footer>
+
+</body>
+</html>
