@@ -584,6 +584,16 @@ footer {
     .formulario {
 
         padding: 20px;
+
+    }
+
+    #cupon2 { margin-left: 20px; }
+    #cupon3 { margin-left: 40px; }
+
+    .cupon-descuento {
+
+        min-width: 90px;
+        font-size: 1.6rem;
         
     }
 
@@ -777,4 +787,93 @@ footer {
     font-family: inherit;
     font-size: 1rem;
 
+}
+
+
+
+
+
+
+
+.cupones {
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    padding-bottom: 60px;
+}
+
+.cupon {
+    position: relative;
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    max-width: 520px;
+    min-height: 150px;
+    margin-top: -70px;
+    border: 3px dashed var(--color-secundario);
+    border-radius: var(--radio);
+    background-color: var(--color-fondo2);
+    box-shadow: var(--sombra);
+    transition: transform 0.3s;
+}
+
+.cupon:first-child {
+    margin-top: 0;
+}
+
+
+
+#cupon1 { z-index: 1; margin-left: 0; }
+#cupon2 { z-index: 2; margin-left: 60px; }
+#cupon3 { z-index: 3; margin-left: 120px; }
+
+
+
+.cupon:hover {
+    z-index: 10;
+    transform: translateY(-10px);
+}
+
+.cupon-descuento {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    border-radius: 12px 0 0 12px;
+    background-color: var(--color-secundario);
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.cupon-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 20px;
+}
+
+.cupon-info h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--color-titulos);
+}
+
+.cupon-info strong {
+    color: var(--color-secundario);
+}
+
+
+.etiqueta {
+    position: absolute;
+    top: -14px;
+    right: 15px;
+    z-index: 5;
+    padding: 4px 14px;
+    border-radius: 20px;
+    background-color: var(--color-principal);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 700;
 }
