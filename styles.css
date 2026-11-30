@@ -877,3 +877,15 @@ footer {
     font-size: 0.8rem;
     font-weight: 700;
 }
+
+
+.datosContacto a:link,
+.datosContacto a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+.datosContacto a:hover {
+    color: var(--color-secundario);
+    text-decoration: underline;
+}
