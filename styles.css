@@ -41,6 +41,7 @@
 }
  
 
+
 :root[data-theme="dark"] {
 
     --color-fondo: oklch(18% 0.03 250);
@@ -64,6 +65,7 @@
 }
 
 
+
 /* Dar formato base a la web, como un reset */
 
 * {
@@ -72,6 +74,7 @@ padding: 0px;
 margin: 0px;
 box-sizing: border-box;
 }
+
 
 
 
@@ -91,11 +94,13 @@ body {
 
 
 
+
 .seccion {
     max-width: 1100px;
     margin: 0 auto;
     padding: 80px 25px;
 }
+
 
 .cabecera {
 
@@ -115,6 +120,7 @@ body {
 
 }
 
+
 .logo {
 
     display: flex;
@@ -126,6 +132,7 @@ body {
     letter-spacing: 3px;
 
 }
+
 
 /*Aplicar al primer hijo que es span de logo*/
 .logo>span:first-child {
@@ -143,11 +150,13 @@ body {
 
 
 
+
 .icono {
 
     font-size: 45px;
     color: var(--color-secundario)
 }
+
 
 
 /*HACER NAVBAR*/
@@ -157,6 +166,7 @@ body {
 }
 
 
+
 .navbar a {
 
     color: white;
@@ -164,6 +174,9 @@ body {
     font-weight: 600;
     
 }
+
+
+
 
 
 .hero {
@@ -177,6 +190,7 @@ body {
 }
 
 
+
 .contenidoHero {
 
     max-width: 800px;
@@ -188,6 +202,7 @@ body {
 }
 
 
+
 .icono-grande {
 
     font-size: 70px;
@@ -196,6 +211,7 @@ body {
 
 
 }
+
 
 
 
@@ -214,6 +230,7 @@ text-shadow: var(--sombra);
 }
 
 
+
 .titulillo {
 
     margin-top: 15px;
@@ -225,6 +242,8 @@ text-shadow: var(--sombra);
 }
 
 
+
+
 .descripcion {
 
     max-width: 600px;
@@ -234,6 +253,7 @@ text-shadow: var(--sombra);
 
 
 }
+
 
 
 
@@ -252,12 +272,16 @@ text-shadow: var(--sombra);
 
 }
 
+
 .botonCarta:hover {
 
     box-shadow: 0 8px 25px rgba(247,37,133,0.5);
 
 
 }
+
+
+
 
 
 .cartaSeccionCorta {
@@ -267,6 +291,8 @@ text-shadow: var(--sombra);
     padding: 80px 25px;
 
 }
+
+
 
 .cartaSeccionCorta h2, .contacto h2 {
 
@@ -288,13 +314,18 @@ text-shadow: var(--sombra);
 
 }
 
+
+
 .parrafo::first-line {
 
     font-weight: 700;
 
     color: var(--color-titulos);
 
+
 }
+
+
 
 .parrafo::first-letter {
 
@@ -302,9 +333,13 @@ text-shadow: var(--sombra);
 
     font-size: 2.4rem;
 
+
     color: var(--color-secundario);
 
 }
+
+
+
 
 
 
@@ -323,6 +358,8 @@ text-shadow: var(--sombra);
 
 }
 
+
+
 .platoArticle {
 
     display: flex;
@@ -340,6 +377,7 @@ text-shadow: var(--sombra);
 
 }
 
+
 .platoArticle .material-symbols-outlined {
 
     font-size: 45px;
@@ -347,6 +385,9 @@ text-shadow: var(--sombra);
     margin-bottom: 15px;
 
 }
+
+
+
 
 
 .platoArticle h3 {
@@ -359,11 +400,15 @@ text-shadow: var(--sombra);
 }
 
 
+
+
 .platoArticle p {
 
     line-height: 1.6;
     margin-bottom: 20px;
 }
+
+
 
 .platoArticle strong {
     font-size: 1.3rem;
@@ -371,9 +416,13 @@ text-shadow: var(--sombra);
 }
 
 
+
+
 .horario-seccion {
     max-width: 800px;
 }
+
+
 
 
 .tabla-horario {
@@ -385,11 +434,16 @@ text-shadow: var(--sombra);
 
 
 
+
+
 .horario {
     width: 100%;
     border-collapse: collapse;
     background-color: var(--color-fondo2);
 }
+
+
+
 
 
 .horario th {
@@ -402,14 +456,18 @@ text-shadow: var(--sombra);
 
 }
 
+
 .horario td {
     padding: 15px 18px;
     border-bottom: 1px solid var(--color-borde);
 }
 
+
 .horario tbody tr:hover {
     background-color: rgba(247,37,133,0.08);
 }
+
+
 
 
 
@@ -419,24 +477,36 @@ text-shadow: var(--sombra);
 }
 
 
+
+
 .horario td:first-child {
     font-weight: 700;
     color: var(--color-titulos);
 }
+
 
 .cerrado {
     color: var(--color-secundario);
     font-weight: 700;
 }
 
+
+
 .horario tbody tr:last-child td {
     border-bottom: none;
 }
+
+
+
+
 
 .horario td:last-child,
 .horario th:last-child {
     text-align: right;
 }
+
+
+
 
 .seccion h2 {
     font-family: "Playfair Display", serif;
@@ -448,6 +518,9 @@ text-shadow: var(--sombra);
 }
 
 
+
+
+
 .contacto {
 
     padding: 80px 20px;
@@ -457,10 +530,14 @@ text-shadow: var(--sombra);
 
 }
 
+
 .contacto h2 {
 
     color: white;
 }
+
+
+
 
 
 .datosContacto {
@@ -474,16 +551,25 @@ text-shadow: var(--sombra);
     margin-top: 35px;
 }
 
+
+
+
+
 .datosContacto p {
     display: flex;
     align-items: center;
     gap: 8px;
 }
 
+
+
+
 .datosContacto .material-symbols-outlined {
 
     color: var(--color-secundario);
 }
+
+
 
 
 footer {
@@ -504,6 +590,8 @@ footer {
     height: var(--alto-pie);
 }
 
+
+
 #icono {
 
 
@@ -512,6 +600,9 @@ footer {
     color: var(--color-secundario);
 
 }
+
+
+
 
 
 /*Para los links en el texto*/
@@ -523,10 +614,14 @@ footer {
     font-weight: 600;
 }
 
+
+
 .enlace:visited {
 
     color: #8789C0;
 }
+
+
 
 .enlace:hover {
 
@@ -538,6 +633,7 @@ footer {
 
 
 
+
 /* links en el menú*/
 
 .navbar a:visited {
@@ -546,11 +642,16 @@ footer {
 
 }
 
+
+
 .navbar a:hover {
 
     color: var(--color-secundario);
 
 }
+
+
+
 
 
 /*CSS botón cambiar tema oscuro tema claro*/
@@ -581,11 +682,15 @@ footer {
 
 }
 
+
+
 .botonTema:hover {
 
     background-color: var(--color-secundario);
     
 }
+
+
 
 /* padding quitar pa entrantes*/
 #entrantes {
@@ -593,6 +698,8 @@ footer {
     padding-top: 0;
 
 }
+
+
 
 
 
@@ -604,6 +711,8 @@ footer {
     max-width: 700px;
 
 }
+
+
 
 .formulario {
 
@@ -618,6 +727,8 @@ footer {
 
 }
 
+
+
 .campo {
 
     display: flex;
@@ -628,6 +739,8 @@ footer {
 }
 
 
+
+
 .campo-doble {
 
     display: flex;
@@ -635,12 +748,16 @@ footer {
 
 }
 
+
 .campo label {
 
     font-weight: 600;
     color: var(--color-titulos);
     
 }
+
+
+
 
 .campo input, .campo select, .campo textarea {
 
@@ -656,6 +773,7 @@ footer {
 
 
 
+
 .campo input:focus, .campo select:focus, .campo textarea:focus {
 
     outline: none;
@@ -663,6 +781,7 @@ footer {
     background-color: var(--color-fondo-foco);
 
 }
+
 
 
 
@@ -681,7 +800,11 @@ footer {
 
 
 
-/* cupones (position y z-index) */
+
+
+
+
+/* cupones*/
 
 .cupones {
     display: flex;
@@ -689,6 +812,8 @@ footer {
     margin-top: 40px;
     padding-bottom: 60px;
 }
+
+
 
 .cupon {
     position: relative;
@@ -704,9 +829,11 @@ footer {
     transition: transform 0.3s;
 }
 
+
 .cupon:first-child {
     margin-top: 0;
 }
+
 
 
 
@@ -716,7 +843,9 @@ footer {
 
 
 
-/* El hover sube el cupón. El z-index va con ID para que gane a los de arriba */
+
+
+
 .cupon:hover {
     transform: translateY(-10px);
 }
