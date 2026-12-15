@@ -917,6 +917,10 @@ footer {
     filter: sepia(40%) contrast(110%);
 }
 
+.fotoPlato:hover {
+    filter: none;
+}
+
 
 
 
