@@ -242,8 +242,6 @@ text-shadow: var(--sombra);
 }
 
 
-
-
 .descripcion {
 
     max-width: 600px;
@@ -253,8 +251,6 @@ text-shadow: var(--sombra);
 
 
 }
-
-
 
 
 
@@ -272,16 +268,12 @@ text-shadow: var(--sombra);
 
 }
 
-
 .botonCarta:hover {
 
     box-shadow: 0 8px 25px rgba(247,37,133,0.5);
 
 
 }
-
-
-
 
 
 .cartaSeccionCorta {
