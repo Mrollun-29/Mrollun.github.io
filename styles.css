@@ -969,7 +969,7 @@ footer {
 
 
 
-/* RESPONSIVE: los media queries siempre al final, para que no los pisen las reglas de arriba */
+/* Los media queries al final para que no lo pisen las reglas anteriores */
 
 
 @media (max-width: 700px) {
